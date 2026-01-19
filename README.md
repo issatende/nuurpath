@@ -8,34 +8,34 @@ A comprehensive travel booking platform with React frontend and Node.js/Express 
 
 1. **Start the backend server:**
 ```bash
-cd backend
+cd server
 npm install
 node server.js
 ```
 
 2. **Start the frontend development server:**
 ```bash
-cd frontend
+cd client
 npm install
 npm start
 ```
 
 The application will be available at:
 - Frontend: `http://localhost:3000`
-- Backend API: `http://localhost:5000`
+- Backend API: `http://localhost:5001`
 
 ### Production Deployment
 
 1. **Build the frontend:**
 ```bash
-cd frontend
+cd client
 npm run build
 ```
 
 2. **Set up environment variables:**
 Create a `.env` file in the `backend` directory with:
 ```
-PORT=5000
+PORT=5001
 MONGO_URI=mongodb://localhost:27017/nuurpath_travels
 JWT_SECRET=Nuurpath2025
 NODE_ENV=production
@@ -43,12 +43,12 @@ NODE_ENV=production
 
 3. **Start the production server:**
 ```bash
-cd backend
+cd server
 npm install
 node server.js
 ```
 
-The production application will be available at: `http://localhost:5000`
+The production application will be available at: `http://localhost:5001`
 
 ### Using the Deployment Script
 
@@ -59,34 +59,12 @@ Run the deployment script to automate the process:
 
 ## 📁 Project Structure
 
-```
-nuurpath-travels/
-├── backend/              # Node.js/Express backend
-│   ├── config/           # Database configuration
-│   ├── controllers/      # Route controllers
-│   ├── middleware/        # Express middleware
-│   ├── models/           # Mongoose models
-│   ├── routes/           # API routes
-│   └── server.js         # Main server file
-├── frontend/             # React frontend
-│   ├── public/           # Static files
-│   ├── src/              # React source code
-│   │   ├── api/          # API service files
-│   │   ├── components/   # React components
-│   │   ├── contexts/      # React contexts
-│   │   ├── pages/        # Page components
-│   │   ├── __tests__/    # Unit tests
-│   │   └── App.js        # Main App component
-│   └── package.json      # Frontend dependencies
-├── deploy.sh             # Deployment script
-└── README.md             # Project documentation
-```
 
 ## 🧪 Testing
 
 Run unit tests:
 ```bash
-cd frontend
+cd client
 npm test
 ```
 
@@ -135,7 +113,7 @@ npm test
 Create a `.env` file in the backend directory:
 
 ```
-PORT=5000
+PORT=5001
 MONGO_URI=mongodb://localhost:27017/nuurpath_travels
 JWT_SECRET=Nuurpath2025 
 NODE_ENV=development
